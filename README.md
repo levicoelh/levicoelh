@@ -1,25 +1,29 @@
-## Bem-vindo(a) ao perfil do levi 😁
+# Olá, eu sou o Levi Gustavo Coelho Maciel 👋
 
- <div>
-   <a href="https://github.com/levicoelh">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=levicoelh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=levicoelh&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
-    
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
- 
-<br>
- 
+📍 Manaus, AM — estudante de **Análise e Desenvolvimento de Sistemas** na Fametro (5º período).
 
- 
-<div> 
+Trabalhei como **estagiário de TI/Administrativo na Defensoria Pública do Amazonas** (2024–2026), com suporte técnico, diagnóstico de hardware, controle de estoque de peças e atendimento ao público. Também atuo com apoio computacional e edição de vídeo na Maranatha desde 2023.
 
-  <a href="https://instagram.com/levicoelh" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- 
-  <a href = "mailto:levigustac@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/levicoelho" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
+## 🎯 Foco atual
+
+- 🛠️ **Suporte de TI** — hardware, configuração de dispositivos e atendimento ao usuário
+- 🌐 **Redes de computadores** (em formação) — fundamentos de redes, MikroTik/RouterOS e switches Datacom
+- 💻 **Programação** — Java, C++ e SQL (básico/intermediário), lógica e estruturas de dados
+- 📊 **Dados e planilhas** — Excel e Power BI avançado
+
+## 🌱 Estudando agora
+
+- Conceitos Básicos de Redes — Cisco Networking Academy
+- MikroTik/RouterOS e Datacom
+- Programação em Java — Udemy
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/levi-gustavo-coelho-maciel-573080327)
+[![Gmail](https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:levigustac@gmail.com)
+[![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/levicoelh)
+
+---
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=levicoelh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=levicoelh&layout=compact&langs_count=6&theme=tokyonight)
